@@ -3,6 +3,7 @@ body {
 }
 
 .site-header {
+  text-align: center;
   display: flex;
   align-items: center;
   gap: 0.65rem;
