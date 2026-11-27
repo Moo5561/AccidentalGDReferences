@@ -22,6 +22,13 @@ body {
   margin: 0;
 }
 
+.title-logo {
+  max-height: 4rem; /* Adjust this height to scale your logo */
+  max-width: 80vw;  /* Prevents it from overflowing on mobile screens */
+  width: auto;
+  display: block;
+}
+
 .tumblr-icon {
   width: 2rem;
   height: 2rem;
